@@ -1,0 +1,41 @@
+Package: rustflare
+Architecture: all
+Version: 0.25.0-1
+Priority: optional
+Section: oldlibs
+Maintainer: SkyCtl contributors
+Depends: skyctl (>= 0.25.0)
+Filename: pool/main/amd64/rustflare_0.25.0-1_all.deb
+Size: 1736
+MD5sum: 21fcc037d00bcad3532fb5ee400edfa1
+SHA1: 290ca709b7c357ed791bdf7359896a7f8464f689
+SHA256: e433aed1f58e2f2e494ca7826792011b09341dfbf67cb9ab6e09ca11a59252e6
+SHA512: 0f1c3f86f48bfd4ad7dc402b42ad74b7bc0d84289b03b3c5a2129812e7fad2bb46bad30c4dd72699ec6dd91f46ce302e94e34119339517fc34b71683ab3047ca
+Description: transitional package: RustFlare is now called SkyCtl
+ RustFlare was renamed SkyCtl. This package only pulls in the package
+ skyctl and keeps the old command names (rustflare-diag, rustflare-user, ...)
+ working as links to the new ones. It can be removed once nothing uses them:
+ sudo apt purge rustflare
+
+Package: skyctl
+Architecture: amd64
+Version: 0.25.0-1
+Priority: optional
+Section: science
+Maintainer: SkyCtl contributors
+Installed-Size: 112386
+Depends: ca-certificates, curl, libc6 (>= 2.35), libgcc-s1, libstdc++6, libudev1, libusb-1.0-0, python3, usbutils
+Recommends: bluez, avahi-daemon, astrometry.net, pciutils
+Breaks: rustflare (<< 0.25.0~)
+Replaces: rustflare (<< 0.25.0~)
+Filename: pool/main/amd64/skyctl_0.25.0-1_amd64.deb
+Size: 15193412
+MD5sum: 6dc1fb05fa5414219b9cec7451bd2616
+SHA1: c4e95c6d09afb5ba0398cace7c9c0cfb28533d51
+SHA256: f537a355c21366c64ea7da0d3b0fd35e29a2580d09f8dee76c41a55ba6ccf399
+SHA512: afc9fab8618dd3850c5aa685475510e97cea0e69c8a0239e8a4d7daa94e6c2612fe32f9de8f03b1f8c6efc5a71028edfb25f73875b824c597e9eafe3069fa1cb
+Description: Headless web-controlled solar and planetary imaging server
+ Headless web-controlled solar and planetary imaging for a Raspberry Pi or an
+ x86-64 Linux computer: Player One and ZWO cameras, ZWO, iOptron, OnStep and
+ Sky-Watcher mounts, tracking, guiding, flats.
+

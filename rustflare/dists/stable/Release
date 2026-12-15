@@ -1,0 +1,31 @@
+Architectures: arm64 amd64
+Codename: stable
+Components: main
+Date: Tue, 15 Dec 2026 01:09:24 +0000
+Label: RustFlare
+Origin: RustFlare
+Suite: stable
+MD5Sum:
+ 43c11706146eee5befc693b47dfbdc9d              148 Release
+ c5d40aefa22aba657b241268dc4214f1             1852 main/binary-amd64/Packages
+ b95a662b0c0d550e3a9146d39c0c23fe             1074 main/binary-amd64/Packages.gz
+ a1e7733e9ae4b9f974fa9ec4cdaf6449             1851 main/binary-arm64/Packages
+ 51070a063bb831f0f19060d36f9843bf             1073 main/binary-arm64/Packages.gz
+SHA1:
+ 4f61308217298ecdbf77e324add3c236be99ccd5              148 Release
+ 41a17d5b521ae7f2ab899e61fa67e6f5ca59af5a             1852 main/binary-amd64/Packages
+ ae9b7304306a2f82429cbcfbaeb07c11d93a853d             1074 main/binary-amd64/Packages.gz
+ ebba084ac76fb4099a6e9867207bc81b4ba1e5ad             1851 main/binary-arm64/Packages
+ be373155c8477e81d2df81364a75e0eba248e608             1073 main/binary-arm64/Packages.gz
+SHA256:
+ 74dc593424ef45127d785a5475aa249a2ae01428a50bf72cb004eb8677dfba12              148 Release
+ a945d4b83b14e7bd5b71cb3936cfbaa22e890fd7c5d06d42b3b744e4e0b001b1             1852 main/binary-amd64/Packages
+ f34872a72e6e849e959ffbcec85a4daedf2818e6f672f55fabb5f2eb98c12b53             1074 main/binary-amd64/Packages.gz
+ aa7db020cbb4c1a9655a3848ec8163f81c06f4b7503f8a93f2a5767fd2274c71             1851 main/binary-arm64/Packages
+ 69ae7a09524606d87502d5bd2f28cae86b71bad2a6771a9f927d49814835883b             1073 main/binary-arm64/Packages.gz
+SHA512:
+ 31487647c429c886727d8dda389462592aa4688503c76eca7a48e27ac885571498bb0a5932f90c7b7db0cca7e4a81d7c5bf814562fff55429cb8e1c909ce804b              148 Release
+ d45c66e3440c979a8edf249a84f6ec8c8eb8d10a52652f476ea8957905a94bf75eaf4cbe2d44b6eecbb451c2c118074fcace03c2ecf033617586dac8efe922ac             1852 main/binary-amd64/Packages
+ a3eb463b1dd2b9e14d33b11ca29cdba80552107697a4c730a7559ee941c866abbd8df9ca8178785101314234906acd62f28f674bd75b387b6cfc13540fc83b00             1074 main/binary-amd64/Packages.gz
+ b52c6276a89e5e1af9ab0c10c70c5b1363088a4bea4c52615a15a460863a76206a0aaa0d9caa6a29be24024e086a45bb7a14e34b5ff17838ebe0fe1095519d1e             1851 main/binary-arm64/Packages
+ b9fa8ce066df6080a94936343ff3f06dfe22361a5fb04805272bc8f6db9e9253c5dc74c8ce973a35064becec17dc0f762382aa022c1540e68ff4a097fd646787             1073 main/binary-arm64/Packages.gz
